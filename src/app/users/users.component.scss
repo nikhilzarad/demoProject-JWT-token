@@ -1,0 +1,72 @@
+.user-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(24, 138, 203, 0.08);
+  // padding: 2rem;
+  // margin: 2rem 0;
+}
+.card-shadow {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* subtle shadow */
+  border-radius: 8px;
+  padding: 16px;
+  background-color: #fff;
+  margin-top: 30px;
+}
+
+.user-card h2 {
+  margin-bottom: 1.5rem;
+  font-size: 1.4rem;
+  font-weight: 600;
+  border-bottom: 2px solid #eaf6fb;
+  padding-bottom: 0.5rem;
+}
+
+.search-bar {
+  margin-bottom: 1rem;
+  input {
+    width: 300px;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    border: 1px solid #b3c6d9;
+    font-size: 1rem;
+  }
+}
+
+.table-responsive {
+  overflow-x: auto;
+}
+
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+.user-table th,
+.user-table td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid #eaf6fb;
+}
+
+.user-table th {
+  background: #f5fafd;
+  font-weight: 600;
+}
+
+.edit-btn {
+  background: #ffc107;
+  color: #222;
+  border: none;
+  border-radius: 6px;
+  padding: 0.4rem 1rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.details-link {
+  color: #1976d2;
+  text-decoration: underline;
+  cursor: pointer;
+  font-weight: 500;
+}

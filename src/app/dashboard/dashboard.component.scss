@@ -1,0 +1,76 @@
+.dashboard-container {
+  padding: 20px;
+}
+
+.user-profile-card {
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  max-width: 800px;
+  margin: auto;
+}
+
+.card-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.profile-info {
+  flex: 1;
+}
+
+.profile-header h2 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.profile-header p {
+  color: #666;
+  margin-top: 4px;
+}
+
+.profile-details {
+  margin-top: 20px;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.detail-col {
+  width: 45%;
+}
+
+.label {
+  font-weight: bold;
+  display: block;
+  color: #f5f5f59e;
+}
+
+.value {
+  color: #fff;
+}
+
+.profile-image img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid #007bff;
+}
+.detail-col .value {
+  cursor: pointer;
+}
+
+.user-profile-card {
+  background: #007bff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); /* Soft shadow */
+  border-radius: 8px; /* Optional: smooth corners */
+  background-color: #007bff;
+  color: #fff;
+  padding: 20px; /* Optional: spacing inside the card */
+}
